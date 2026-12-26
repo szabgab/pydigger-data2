@@ -14,8 +14,8 @@
   "download_source": null,
   "pub_date": 1798317082,
   "project_urls": {
-    "Issues": "https://github.com/creatis-ULTIM/PyMUST/issues",
     "Homepage": "https://www.biomecardio.com/MUST",
+    "Issues": "https://github.com/creatis-ULTIM/PyMUST/issues",
     "Repository": "https://github.com/creatis-ULTIM/PyMUST"
   },
   "has_github_actions": true,
